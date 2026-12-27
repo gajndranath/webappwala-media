@@ -1,0 +1,7 @@
+{"title":"gym-january","voice":"hm_psi","speed":1.08,"scenes":[
+{"say":"जिम वालों! जनवरी आ गई।","words":"Gym walo! *January* aa gayi","prop":"dumbbell","bg":"light","shape":"circle","layout":"top","ghost":"2027"},
+{"say":"न्यू ईयर पर, सब जिम ढूँढते हैं।","words":"New Year par, sab *gym* dhoondte hain","prop":"calendar","bg":"blue","shape":"square","layout":"bottom","ghost":"JAN"},
+{"say":"पर कहाँ? गूगल पर।","words":"Par kahan? *Google* par","prop":"magnifier","bg":"dark","shape":"circle","layout":"top","ghost":"near me"},
+{"say":"वहाँ आपका जिम दिखता है?","words":"Wahan *aapka* gym dikhta hai?","prop":"shop","bg":"light","shape":"bar","layout":"bottom","ghost":"?"},
+{"say":"टाइमिंग, फीस, फ्री ट्रायल। सब एक वेबसाइट पर।","words":"Timing, fees, free trial. Sab ek *website* par","prop":"phone","bg":"dark","shape":"square","layout":"top"}],
+"cta_say":"फ्री डेमो चाहिए? डी एम करो, डेमो।","cta":"DM karo: DEMO"}
