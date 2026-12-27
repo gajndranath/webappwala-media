@@ -1,0 +1,108 @@
+{
+ "title": "gym-new-year",
+ "voice": "hm_psi",
+ "speed": 1.08,
+ "hold": 2.4,
+ "scenes": [
+  {
+   "say": "जिम ओनर्स, रुको!",
+   "words": "Gym owners, *stop!*",
+   "prop": "dumbbell",
+   "bg": "light",
+   "shape": "circle",
+   "layout": "top"
+  },
+  {
+   "say": "जनवरी के नए मेंबर्स, कहीं पड़ोस वाले जिम में तो नहीं जा रहे?",
+   "words": "Are your January members joining the gym next *door?*",
+   "prop": "calendar",
+   "bg": "blue",
+   "shape": "square",
+   "layout": "top"
+  },
+  {
+   "say": "हर न्यू ईयर पर, लोग गूगल पर लिखते हैं... जिम नियर मी।",
+   "words": "Every New Year, people search on *Google*",
+   "prop": "magnifier",
+   "bg": "dark",
+   "shape": "circle",
+   "layout": "top",
+   "extra": {
+    "type": "search",
+    "text": "gym near me"
+   },
+   "extra_at": 0.6
+  },
+  {
+   "say": "जाने से पहले वो देखना चाहते हैं: फीस, टाइमिंग, और फोटोज़।",
+   "words": "Before they visit, they want to *see*",
+   "prop": "phone",
+   "bg": "light",
+   "shape": "square",
+   "layout": "top",
+   "extra": {
+    "type": "chips",
+    "items": [
+     "Fees",
+     "Timings",
+     "Photos"
+    ]
+   },
+   "extra_at": 0.5,
+   "extra_gap": 0.5
+  },
+  {
+   "say": "अब अगर आपकी वेबसाइट ही नहीं है, तो उन्हें ये सब मिलेगा कहाँ?",
+   "words": "No *website?* Then where will they find all this?",
+   "prop": "shop",
+   "bg": "dark",
+   "shape": "square",
+   "layout": "bottom"
+  },
+  {
+   "say": "अब सोचो! आपके जिम की अपनी वेबसाइट। फीस, टाइमिंग, ट्रेनर्स, सब एक जगह।",
+   "words": "Now imagine your gym's own *website*",
+   "prop": "laptop",
+   "bg": "light",
+   "shape": "square",
+   "layout": "top",
+   "extra": {
+    "type": "chips",
+    "items": [
+     "Fees",
+     "Timings",
+     "Trainers"
+    ]
+   },
+   "extra_at": 0.5,
+   "extra_gap": 0.5
+  },
+  {
+   "say": "एक बटन दबाया, और फ्री ट्रायल बुक! मैसेज सीधा आपके वॉट्सऐप पर।",
+   "words": "One tap books a free *trial*",
+   "prop": "bell",
+   "bg": "blue",
+   "shape": "circle",
+   "layout": "top",
+   "extra": {
+    "type": "notify",
+    "title": "New free trial booking",
+    "sub": "Straight to your WhatsApp"
+   },
+   "extra_at": 0.55
+  },
+  {
+   "say": "ये वेबसाइट हम बनाते हैं। हम हैं वेब ऐप वाला, ग्रेटर नोएडा से।",
+   "words": "We build this for you. We are *WebAppWala*",
+   "prop": "robot",
+   "bg": "light",
+   "shape": "circle",
+   "layout": "top"
+  }
+ ],
+ "cta_say": "अपने जिम का फ्री डेमो देखना है? अभी डी एम करो... डेमो!",
+ "cta": "DM us: DEMO",
+ "cta_small": "Free demo for your gym?",
+ "end_what": "Websites, apps and AI tools",
+ "end_who": "for local businesses"
+}
