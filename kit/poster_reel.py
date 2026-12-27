@@ -1,4 +1,4 @@
-"""Poster-style WebAppWala reel, made locally: no paid credits.
+"""OLD slide style, rejected by the owner: use kit/film instead. Poster-style WebAppWala reel, made locally: no paid credits.
   python3 kit/poster_reel.py config.json --sheet sheet.png     look first
   python3 kit/poster_reel.py config.json out.mp4
 Needs the Kokoro voice in $KOKORO_DIR (default /home/claude/tts), made by the webappwala-reels skill's setup.sh.
